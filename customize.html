@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>About Us - Dress Boutique</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: skyblue; /* Sets the background color */
+        }
+
+        .top-heading {
+            background-color: #87CEEB; /* Lighter sky blue for contrast */
+            padding: 10px 0;
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 10px;
+        }
+
+        .top-heading img {
+            width: 120px;
+            height: 100px;
+            margin-right: 5px;
+        }
+
+        .top-heading h1 {
+            font-size: 2.5rem;
+            color: #000000eb;
+            text-shadow: 3px 3px 5px rgba(98, 243, 206, 0.336);
+            margin: 0;
+            padding: 5px 10px;
+            display: flex;
+            align-items: center;
+            font-weight: 1000;
+            font-family: 'Papyrus';
+        }
+
+        .category-section {
+            padding: 50px 0;
+            background-color: skyblue;
+        }
+
+        .category-card {
+            border-radius: 10px;
+            padding: 20px;
+            text-align: center;
+            background: rgb(0, 235, 235);
+            color: black;
+            box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease-in-out;
+            cursor: pointer; /* Makes it look clickable */
+        }
+
+        .category-card:hover {
+            transform: scale(1.1); /* Zoom-in effect */
+        }
+
+        .materials-section {
+            background-color: skyblue;
+            padding: 50px 0;
+        }
+    </style>
+</head>
+<body>
+    <!-- Top Heading -->
+    <header class="top-heading">
+        <img src="cstm-logo1.png" alt="Dress Boutique Logo">
+        <h1>Our Collections</h1>
+    </header>
+
+    <!-- Categories Section -->
+    <section class="category-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="category-card" onclick="navigateTo('mens.html')">
+                        <h3>Men's Wear</h3>
+                        <p>Explore stylish and trendy outfits designed exclusively for men.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="category-card" onclick="navigateTo('womens.html')">
+                        <h3>Women's Wear</h3>
+                        <p>Discover elegant and fashionable clothing tailored for women.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="category-card" onclick="navigateTo('kids.html')">
+                        <h3>Kids' Wear</h3>
+                        <p>Adorable and comfortable outfits for children of all ages.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Materials Section -->
+    <section class="category-section materials-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-3 mb-4">
+                    <div class="category-card" onclick="navigateTo('cotton.html')">
+                        <h4>Cotton</h4>
+                        <p>Breathable and comfortable fabric for all seasons.</p>
+                    </div>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <div class="category-card" onclick="navigateTo('lycra.html')">
+                        <h4>Lycra</h4>
+                        <p>Stretchable and form-fitting material for a stylish look.</p>
+                    </div>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <div class="category-card" onclick="navigateTo('jeans.html')">
+                        <h4>Jeans</h4>
+                        <p>Durable denim wear for every occasion.</p>
+                    </div>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <div class="category-card" onclick="navigateTo('silk.html')">
+                        <h4>Silk</h4>
+                        <p>Luxurious and elegant fabric for special moments.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        function navigateTo(page) {
+            window.location.href = page; // Redirect to the clicked page
+        }
+    </script>
+
+    <!-- Bootstrap JS and dependencies -->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.0.7/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+</html>
